@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>Binky Craft - Devlog Twenty Two</title>
+    <link rel="website icon" type="png" href="Images/youtube_racheal_background_potato_v1.png">
+    <meta name="description" content="Case study page of Project" />
+
+    <link rel="stylesheet" href="css/style.css" />
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400;600;700;900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <div class="header__content">
+        <div class="header__logo-container">
+          <div class="header__logo-img-cont">
+            <img
+              src="Images/youtube_racheal_background_potato_v1.png"
+              alt="Ram Maheshwari Logo Image"
+              class="header__logo-img"
+            />
+          </div>
+          <span class="header__logo-sub">BinkyCraft</span>
+        </div>
+        <div class="header__main">
+          <ul class="header__links">
+            <li class="header__link-wrapper">
+              <a href="./index.html" class="header__link"> Home </a>
+            </li>
+            <li class="header__link-wrapper">
+              <a href="BinkyCraft_About.html" class="header__link">About </a>
+            </li>
+            <li class="header__link-wrapper">
+              <a href="BinkyCraft_Recipes.html" class="header__link">Recipes </a>
+            </li>              
+          </ul>
+          <div class="header__main-ham-menu-cont">
+            <img
+              src="./assets/svg/ham-menu.svg"
+              alt="hamburger menu"
+              class="header__main-ham-menu"
+            />
+            <img
+              src="./assets/svg/ham-menu-close.svg"
+              alt="hamburger menu close"
+              class="header__main-ham-menu-close d-none"
+            />
+          </div>
+        </div>
+      </div>
+      <div class="header__sm-menu">
+        <div class="header__sm-menu-content">
+          <ul class="header__sm-menu-links">
+            <li class="header__sm-menu-link">
+              <a href="./index.html"> Home </a>
+            </li>
+
+            <li class="header__sm-menu-link">
+              <a href="BinkyCraft_About.html"> About </a>
+            </li>
+
+            <li class="header__sm-menu-link">
+              <a href="BinkyCraft_Recipes.html"> Recipes </a>
+            </li>            
+          </ul>
+        </div>
+      </div>
+    </header>
+    <section class="project-cs-hero">
+      <div class="project-cs-hero__content">
+        <h1 class="heading-primary">Binky Craft</h1>
+        <div class="project-cs-hero__info">
+          <p class="text-primary">
+            Devlog Twenty Two - World of Storage
+          </p>
+        </div>
+        <!--
+        <div class="project-cs-hero__cta">
+          <a href="https://koopwhip1129.itch.io/foo-di-oh" class="btn btn--bg" target="_blank">Play Game</a>
+        </div>
+        -->
+      </div>
+    </section>
+    <section class="project-details" style="background-image: url(Images/background_dirt.png); background-size: 200px 200px;">
+      <div class="main-container">
+        <div class="project-details__content">
+          <div class="project-details__showcase-img-cont">
+            <img
+              src="Images/BinkyCraft/Devlog_TwentyTwo/many_chests.png"
+              alt="Project Image"
+              class="project-details__showcase-img"
+              style="border-radius: 30px;"
+            />
+          </div>
+          <div class="project-details__content-main">
+            <div class="project-details__desc">
+              <h3 class="project-details__content-title">Devlog Twenty Two Overview</h3>
+              <p class="project-details__desc-para">
+                After creating this devlog, I realized how little is actually in here.
+                But that's ok. I did put some effort into it, and I'm happy with that fact.
+                So, just enjoy what there is.
+              </p>                 
+              <p class="project-details__desc-para">
+                I wasn't going to add chests until later in development.
+                But while playing the game, I am getting really sick of carrying everything I own in my inventory.
+                The test players don't like it either.
+                So I'm adding this chest stuff in.
+                But I'm really hoping no players horde items since it's not impossible they'll have to create a new world at some point.
+                I am still working on a lot of backend stuff afterall.
+                And I keep making tweaks to how stuff spawns in the world.
+              </p>  
+              <p class="project-details__desc-para">
+                This devlog update is called the world of storage, but that's only because of the chest addition.
+                Really, it's more about me adding ways to get a lot more of the items in the game, 
+                and fixing a few problems related to the world.
+                The problems are fixed in some... interesting ways. I'll get to that.
+              </p>  
+              
+              <br>
+
+              <h3 class="project-details__content-title">Main Features</h3>
+              <p class="project-details__desc-para">
+                Ok, so the chest is the biggest feature of this update.
+                I wasn't going to originally add it yet, but it's really annoying not having them in the game.
+                So, now the player can craft and use them.
+              </p> 
+              <div style="margin-left: auto; margin-right: auto; display: block; margin: auto; text-align: center;">
+                <img src="Images/BinkyCraft/Devlog_TwentyTwo/many_chests.png" style="width: 50%;">   <!--I can add borders to these images as well!-->                                                                                                                                             
+              </div>               
+              <p class="project-details__desc-para">
+                Chests were actually a little annoying to add into the game, and it's just because of stuff that I seem to forget about.
+                Like I can't delete the save file for a destroyed chest, when the player destroys that chest, because the player might not save the game afterwards.
+                Then they wouldn't have a save file for that chest to load from.
+                Meaning they would've just lost a chest full of items.
+                It was a lot of dumb stuff like this that made the process take a lot longer.
+              </p>                                       
+              <p class="project-details__desc-para">
+                So I made it where the player can now get a lot more of the items in the game while playing Survival Mode.
+                Like I made it where Amethyst can spawn now underground.
+                I tried to make them like Amethyst Giodes from Minecraft, but I was having troubles making it look good.
+                So for right now, it's just patches of Amethyst underground.
+                Also it only spawns in the Mushroom Forest biome, because why not.
+              </p>             
+              <p class="project-details__desc-para">
+                Another block I added was Obsidian.
+                I decided to add it into the Inferno Realm as a block that can spawn on the top of lava.
+                I think it looks pretty cool honestly.
+                I was going to make it form on the edges of the lava as well, but then it'll just look like the MainWorld with water and sand, but with different textures.
+                So I kept it as this.
+              </p>  
+              <div style="margin-left: auto; margin-right: auto; display: block; margin: auto; text-align: center;">
+                <img src="Images/BinkyCraft/Devlog_TwentyTwo/obsidian_lava.png" style="width: 50%;">   <!--I can add borders to these images as well!-->                                                                                                                                             
+              </div>               
+              <p class="project-details__desc-para">
+                I also gave some crafting recipes to some odds and ends items: Lolipop, Pop, Wooden Storage Crate, and TNT.
+                Now, the Wooden Storage Crate can't store items yet.
+                It's funny to have it in this update called what it is, and not have it store items.
+                I'm just not sure how many items it should store to be fair.
+                Also I'm getting tired of working on saving related scripts.
+                Oh, I also made it where harvesting the potato crop has a small chance to drop poisonous potatoes.
+              </p>  
+              <p class="project-details__desc-para">
+                Now let's talk about some of my fixes for stuff.
+                First one: leaves now disappear naturally over time.
+                It can take a little bit of time for this to happen to help prevent lag, but it does happen.
+                And I am so thankful to myself for adding this because having all the leaves floating in the air was really bothering me.
+                I was gonna take a video of this and show it off, but I'm too active for that right now.
+              </p>  
+              <p class="project-details__desc-para">
+                This is the really funny fix, in my opinion.
+                My game doesn't have an infinite world.
+                So what happened when the player got to the edge of the world?
+                There was an edge and if the player did anything near it, the game would glitch out and stop working.
+                To fix this issue, I did something... yah. I gave the world a giant bedrock wall surrounding the entire thing.
+                Now the player can safely play within the world without creating glitches and ruining their gameplay experience.
+                Though I wouldn't say the wall is the most attractive thing in the world.
+              </p> 
+              <div style="margin-left: auto; margin-right: auto; display: block; margin: auto; text-align: center;">
+                <img src="Images/BinkyCraft/Devlog_TwentyTwo/bedrock_wall_corner.png" style="width: 45%;">   <!--I can add borders to these images as well!-->        
+                <img src="Images/BinkyCraft/Devlog_TwentyTwo/bedrock_wall_corner_ground.png" style="width: 45%;">   <!--I can add borders to these images as well!-->                                                                                                                                          
+              </div>   
+              
+              <br>
+
+              <h3 class="project-details__content-title">Blocks</h3>
+              <p class="project-details__desc-para">
+                There are no new blocks in this devlog update.
+                It's been feeling weird not adding any blocks, but I must stay strong and work on more important stuff.
+              </p>   
+
+              <br>
+              
+              <h3 class="project-details__content-title">Recipes</h3>
+              <p class="project-details__desc-para">
+                I did add in a few recipes for some of the items the player can actually get in survival mode now.
+                So, here they are.
+                My favourite is the pop, which I think is unironically funny.
+              </p> 
+              <div style="margin-left: auto; margin-right: auto; display: block; margin: auto; text-align: center;">
+                <img src="Images/BinkyCraft/Devlog_TwentyTwo/lolipop_recipe.png" style="width: 45%;">   <!--I can add borders to these images as well!-->        
+                <img src="Images/BinkyCraft/Devlog_TwentyTwo/pop_recipe.png" style="width: 45%;">   <!--I can add borders to these images as well!-->    
+                <img src="Images/BinkyCraft/Devlog_TwentyTwo/wooden_storage_crate_recipe.png" style="width: 45%;">   <!--I can add borders to these images as well!-->                                                                                                                                                       
+              </div>  
+              
+              <br>
+
+              <h3 class="project-details__content-title">Conclusion</h3>
+              <p class="project-details__desc-para">
+                Yah, this isn't a long or huge update.
+                But it's a good one.
+                Let me tell you: since I got chests working in this game, I have been having a lot more fun.
+                Actually being able to put a few blocks somewhere for later and freeing up some inventory space is very nice.
+                I know I have the Void Chest in the game, but it's only one chest, and it's not the easiest thing to get.
+              </p>    
+              <p class="project-details__desc-para">
+                So now I have almost every single item obtainable in Survival Mode.
+                There's only a few things left.
+                Once I get the Red Desert looking better, I can add back in that whole blockset.
+                I also need to make a model for the candles.
+                And I think there's only like one or two things after that, and then I'll have all items obtainable.
+                Now, not every single thing really serves a purpose though.
+                But they will eventually, so don't worry about that.
+              </p>  
+              <p class="project-details__desc-para">
+                Now, I have no idea what I might want the next devlog to be.
+                I have an idea of what it probably should be.
+                It's actually something a few playtesters have requested in one way or another.
+                I'll give you a hint: they don't have much Minecraft experience.
+                So, I might roll with this idea.
+                Or I might not.
+                We'll see I guess.
+              </p>                                                                                                
+            </div>
+
+                <a
+                href="index.html"
+                class="btn btn--med btn--theme dynamicBgClr"
+                >Back</a>
+
+            <br>
+            <br>
+            <br>
+
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer class="main-footer">
+      <div class="main-container">
+        <div class="main-footer__upper">
+          <div class="main-footer__row main-footer__row-2">
+            <h4 class="heading heading-sm text-lt">BINKYCRAFT</h4>
+            <p class="main-footer__short-desc">
+              One day when the Earth is gone and the sun has died, humans on distant worlds will still be playing BinkyCraft.
+            </p>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="./index.js"></script>
+  </body>
+</html>
