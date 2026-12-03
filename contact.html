@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta http-equiv="X-UA-Compatible" content="ie=edge" />
-    <title>Binky Craft - Downloads</title>
+    <title>Binky Craft - Contact Me</title>
     <link rel="website icon" type="png" href="Images/youtube_racheal_background_potato_v1.png">
     <meta name="description" content="Case study page of Project" />
 
@@ -18,49 +18,162 @@
     />
   </head>
   <body>
-  <div class="contact-card">
-    <h2>Get in Touch</h2>
-    
-    <!-- Replace your@email.com with your actual email address -->
-    <form action="https://formsubmit.co/7bb2daa41ca305b8c63ed707fcf0cb14"method="POST"><!--7bb2daa41ca305b8c63ed707fcf0cb14-->
-      
-      <!-- Optional: Prevents spam bots -->
-      <input type="text" name="_honey" style="display:none">
-      
-      <!-- Optional: Custom subject line for the email you receive -->
-      <input type="hidden" name="_subject" value="New message from your website!">
 
-      <div class="form-group">
-        <label for="name">Name</label>
-        <input type="text" id="name" name="name" placeholder="Jane Doe" required>
+    <header class="header">
+      <div class="header__content">
+        <div class="header__logo-container">
+          <div class="header__logo-img-cont">
+            <img
+              src="Images/youtube_racheal_background_potato_v1.png"
+              alt="Ram Maheshwari Logo Image"
+              class="header__logo-img"
+            />
+          </div>
+          <span class="header__logo-sub">BinkyCraft</span>
+        </div>
+        <div class="header__main">
+          <ul class="header__links">
+            <li class="header__link-wrapper">
+              <a href="./index.html" class="header__link"> Home </a>
+            </li>
+            <li class="header__link-wrapper">
+              <a href="BinkyCraft_About.html" class="header__link">About </a>
+            </li>
+            <li class="header__link-wrapper">
+              <a href="BinkyCraft_Recipes.html" class="header__link">Recipes </a>
+            </li>
+            <li class="header__link-wrapper">
+              <a href="contact.html" class="header__link">Contact Me</a>
+            </li>          
+          </ul>
+          <div class="header__main-ham-menu-cont">
+            <img
+              src="./assets/svg/ham-menu.svg"
+              alt="hamburger menu"
+              class="header__main-ham-menu"
+            />
+            <img
+              src="./assets/svg/ham-menu-close.svg"
+              alt="hamburger menu close"
+              class="header__main-ham-menu-close d-none"
+            />
+          </div>
+        </div>
       </div>
+      <div class="header__sm-menu">
+        <div class="header__sm-menu-content">
+          <ul class="header__sm-menu-links">
+            <li class="header__sm-menu-link">
+              <a href="./index.html"> Home </a>
+            </li>
 
-      <div class="form-group">
-        <label for="email">Email</label>
-        <input type="email" id="email" name="email" placeholder="jane@example.com" required>
+            <li class="header__sm-menu-link">
+              <a href="BinkyCraft_About.html"> About </a>
+            </li>
+
+            <li class="header__sm-menu-link">
+              <a href="BinkyCraft_Recipes.html"> Recipes </a>
+            </li>
+            
+            <li class="header__sm-menu-link">
+              <a href="contact.html"> Contact Me </a>
+            </li> 
+          </ul>
+        </div>
       </div>
-
-      <div class="form-group">
-        <label for="message">Message</label>
-        <textarea id="message" name="message" placeholder="How can I help you?" required></textarea>
+    </header>
+    <section class="project-cs-hero">
+      <div class="project-cs-hero__content">
+        <h1 class="heading-primary">Binky Craft</h1>
+        <div class="project-cs-hero__info">
+          <p class="text-primary">
+            Contact the Creator
+          </p>
+        </div>
+        <!--
+        <div class="project-cs-hero__cta">
+          <a href="https://koopwhip1129.itch.io/foo-di-oh" class="btn btn--bg" target="_blank">Play Game</a>
+        </div>
+        -->
       </div>
+    </section>
+    <section class="project-details" style="background-image: url(Images/background_dirt.png); background-size: 200px 200px;">
+      <div class="main-container">
+        <div class="project-details__content">
+          <div class="project-details__content-main">
+            <div class="project-details__desc">
+              <h3 class="project-details__content-title">Contact Me</h3>
+              <p class="project-details__desc-para">
+                Do you have any reason to contact me?
+                Send a message.
+                If I see the message, I'll probably reply.
+              </p>
+              <p class="project-details__desc-para">
+                Also it can take a few minutes to send the message.
+                Sorry about that.
+              </p>
 
-      <button type="submit">Send Message</button>
-    </form>
-  </div>
+              <br>
+              
+              <div class="contact-card" style="background-color:#240f00 ; border: 5px solid green;">
+                
+                <form action="https://formsubmit.co/7bb2daa41ca305b8c63ed707fcf0cb14"method="POST">
+                  
+                  <input type="text" name="_honey" style="display:none">
+                  
+                  <input type="hidden" name="_subject" value="New message from your website!">
+
+                  <div class="form-group">
+                    <label class="project-details__desc-para" for="name">Name</label>
+                    <input class="project-details__desc-para" style="color: black;" type="text" id="name" name="name" placeholder="First and Last Name" required>
+                  </div>                
+
+                  <div class="form-group">
+                    <label class="project-details__desc-para" for="email">Email</label>
+                    <input class="project-details__desc-para" style="color: black;" type="email" id="email" name="email" placeholder="binky@craft.com" required>
+                  </div>                
+
+                  <div class="form-group">
+                    <label class="project-details__desc-para" for="message">Message</label>
+                    <textarea class="project-details__desc-para" style="color: black;" id="message" name="message" placeholder="Send a message. Don't be afraid!" required></textarea>
+                  </div>
+
+                  <br>                  
+
+                  <button class="btn btn--med btn--theme dynamicBgClr" type="submit">Send Message</button>
+                </form>
+              </div>              
+
+            </div>
+                <a
+                href="index.html"
+                class="btn btn--med btn--theme dynamicBgClr"
+                >Back</a>
+            <br>
+            <br>
+            <br>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer class="main-footer">
+      <div class="main-container">
+        <div class="main-footer__upper">
+          <div class="main-footer__row main-footer__row-2">
+            <h4 class="heading heading-sm text-lt">BINKYCRAFT</h4>
+            <p class="main-footer__short-desc">
+              Don't be afraid to contact the BinkyCraft creator. They're not an evil god.
+            </p>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="./index.js"></script>
+
   </body>
 </html>
 
   <style>
-    body {
-      font-family: system-ui, -apple-system, sans-serif;
-      background-color: #f4f4f9;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      min-height: 100vh;
-      margin: 0;
-    }
     .contact-card {
       background: #ffffff;
       padding: 2rem;
@@ -97,7 +210,6 @@
     button {
       width: 100%;
       padding: 0.85rem;
-      background-color: #0066cc;
       color: white;
       border: none;
       border-radius: 4px;
@@ -106,6 +218,7 @@
       cursor: pointer;
     }
     button:hover {
-      background-color: #0052a3;
+      background-color: green;
     }
   </style>
+
